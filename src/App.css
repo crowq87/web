@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Teko:wght@300..700&display=swap" rel="stylesheet');
+
+.app-wrapper{
+    background-color: #111111f8;
+    color: white;
+    font-family: 'Teko';
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.navbar{
+    color: rgb(255, 255, 255);
+    background-image: linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0.677));
+    font-family: 'Teko';
+}
+.sbtn{
+    font-family: 'Teko';
+}
