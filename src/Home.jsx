@@ -1,10 +1,13 @@
 import React from "react"
+import { Route, Routes } from'react-router-dom';
+import Card from './Card';
 
 function Home() {
 
   return (
-
-    <h1>List of items</h1>
+    
+    <Card />
+   
 
   )
 }

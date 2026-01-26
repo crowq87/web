@@ -16,3 +16,21 @@
 .sbtn{
     font-family: 'Teko';
 }
+.homepage {
+    background-image: linear-gradient(rgba(24, 24, 24, 0.788), rgb(24, 24, 24)),url(../src/assets/back.jpg);
+    background-size: cover;
+}
+.welcome{
+    font-size: 9cap;
+}
+.smallh{
+    font-size: large;
+    text-align: center;
+}
+.hell{
+    background-image: linear-gradient(rgba(24, 24, 24, 0.788), rgb(24, 24, 24)),url(../src/assets/back.jpg);
+    font-family: 'Teko';
+    background-repeat: no-repeat;
+    background-size: cover ;
+    background-position: 10%;
+}
