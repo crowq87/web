@@ -16,7 +16,7 @@ return(
           <Link to="/home" class="nav-link">Home</Link>
         </li>
         <li class="nav-item">
-          <Link to="/" class="nav-link">Browse</Link>
+          <Link to="/admin" class="nav-link">Admin Board</Link>
         </li>
         <li class="nav-item">
           <Link to="/about" class="nav-link">About</Link>

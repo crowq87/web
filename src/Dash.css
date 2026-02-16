@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.dashboard-wrapper {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+}
+
+/* Sidebar - Fixed position */
+.dashboard-wrapper .sidebar {
+  width: 256px;
+  flex-shrink: 0;
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100vh;
+  z-index: 1000;
+}
+
+/* Main content area - add left margin for sidebar */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-left: 62px; /* Same as sidebar width */
+  width: calc(100% - 256px);
+}
+
+/* Navbar - stays at top of main content */
+.main-content .navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+/* Dashboard Content */
+.dashboard-content {
+  flex: 1;
+  background-color: #212631;
+  overflow-y: auto;
+  padding: 0;
+}

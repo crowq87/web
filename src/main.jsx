@@ -4,6 +4,7 @@ import './index.css'
 import App from './App.jsx'
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap/dist/js/bootstrap.min.js';
+import '@coreui/coreui/dist/css/coreui.min.css'
 
 import { BrowserRouter } from'react-router-dom';
 
